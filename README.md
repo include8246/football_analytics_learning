@@ -1,4 +1,5 @@
-﻿# Football Analytics Learning / 足球数据分析学习
+﻿
+# Football Analytics Learning / 足球数据分析学习
 
 This repository is designed according to the "Football Analytics Learning Guide".  
 It contains learning paths, practice projects, code templates, datasets, and resources.  
@@ -21,3 +22,7 @@ It contains learning paths, practice projects, code templates, datasets, and res
 - Perform analysis and visualization / 进行分析与可视化  
 - Implement machine learning models / 应用机器学习模型  
 - Document results and projects / 记录项目成果与笔记
+  
+# football_analytics_learning
+
+A structured learning path and hands-on projects for football data analytics 30b299236a5af33ad87c6b2069c7715a9e5f962e
